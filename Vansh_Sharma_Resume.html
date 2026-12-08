@@ -146,7 +146,7 @@
         <span class="chip">React 18/19</span><span class="chip">TypeScript</span>
         <span class="chip">Angular 19</span><span class="chip">Tailwind</span>
         <span class="chip">Radix / shadcn</span><span class="chip">React Query</span>
-        <span class="chip">Capacitor</span>
+        <span class="chip">Capacitor</span><span class="chip">Electron</span>
       </div>
     </div>
     <div class="skillgroup">
@@ -192,7 +192,7 @@
     </p>
 
     <div class="highlights">
-      <div class="hl"><span class="num">2</span><span class="cap">Production AI<br>Platforms Shipped</span></div>
+      <div class="hl"><span class="num">4</span><span class="cap">Production AI<br>Platforms Shipped</span></div>
       <div class="hl"><span class="num">90+</span><span class="cap">LLM Tool /<br>Function Calls</span></div>
       <div class="hl"><span class="num">6</span><span class="cap">AI Model<br>Providers Integrated</span></div>
       <div class="hl"><span class="num">E2E</span><span class="cap">Backend · Frontend<br>· AI · Mobile</span></div>
@@ -207,8 +207,15 @@
         <span class="when">Jun 2025 – Present</span>
       </div>
       <ul>
-        <li>Sole engineer behind <b>two production platforms</b> — <b>KiosCart</b> (AI commerce &amp;
-            POS) and <b>EventSH</b> (AI event management) — owning backend, frontend, and the AI layer.</li>
+        <li>Engineer behind Jicama Tech's production platforms — <b>KiosCart</b> (AI commerce &amp;
+            POS), <b>EventSH</b> (AI event management), <b>ComBox</b> (multichannel customer platform) and
+            <b>Gurukulam</b> (multi-tenant LMS) — owning backend, frontend, and the AI layer.</li>
+        <li><b>Gurukulam:</b> built an <b>AI tutor</b> that answers only from the course's own material,
+            and <b>AI test drafting</b> from a lesson, chapter or whole course, reviewed by the teacher.
+            Providers are Claude, OpenAI, Gemini, DeepSeek and Qwen, with each institute's own key stored encrypted.</li>
+        <li><b>ComBox:</b> added an <b>Electron desktop app</b> with an encrypted local database, offline
+            replies and a sync queue that sends each change exactly once. Also added WhatsApp groups,
+            Communities, Channels and Status, and an LMS module linked to Gurukulam.</li>
         <li><b>KiosCart:</b> built a <b>multi-provider agentic LLM assistant</b> (OpenAI / Anthropic
             Claude / Qwen / Groq) with an <b>agentic router</b> that classifies intent and dispatches
             to specialised sub-agents across <b>90+ callable tools</b> — orders, inventory, CRM,
@@ -220,7 +227,7 @@
             structured, validated data.</li>
         <li>Engineered <b>cost-aware multi-provider fallback</b> (primary → secondary models on
             rate-limit / failure) with OpenAI-compatible endpoints for Groq &amp; Qwen DashScope.</li>
-        <li>Delivered the supporting platform across both products: multi-tenant storefronts,
+        <li>Delivered the supporting platform across the products: multi-tenant storefronts,
             JWT/OAuth auth, Razorpay / UPI / PayNow payments, QR check-in, PDF/receipt generation,
             and Capacitor mobile builds (iOS/Android).</li>
         <li><b>Deployed &amp; maintained</b> the platforms on Linux VPS — <b>Nginx</b> reverse proxy
@@ -248,7 +255,7 @@
       </ul>
     </div>
 
-    <h2>Key Projects <span class="priv">Jicama Tech · private repos</span></h2>
+    <h2 style="break-before:page">Key Projects <span class="priv">Jicama Tech · private repos</span></h2>
 
     <div class="job">
       <div class="top">
@@ -278,6 +285,21 @@
             and Puppeteer-generated PDF tickets.</li>
       </ul>
       <div><span class="tag">NestJS</span><span class="tag">React + TS</span><span class="tag">MongoDB</span><span class="tag">OpenAI</span></div>
+    </div>
+
+    <div class="job">
+      <div class="top">
+        <div><span class="ttl">Gurukulam</span> — Multi-tenant Learning Platform</div>
+        <span class="when">Nov 2026 – Present</span>
+      </div>
+      <ul>
+        <li>Each institute gets its own site with a course builder, timed and proctored <b>tests</b>
+            (auto and manual grading), <b>assignments</b> with question papers, live classes, a gradebook,
+            parent view and verifiable certificates.</li>
+        <li><b>AI studio</b> (tutor, summaries, flashcards, test drafting), paid courses with Razorpay /
+            PayNow, admissions, and direct-to-S3 uploads. Tenant isolation is enforced on every query.</li>
+      </ul>
+      <div><span class="tag">NestJS 11</span><span class="tag">React 19</span><span class="tag">MongoDB</span><span class="tag">Socket.IO</span><span class="tag">LLM BYOK</span></div>
     </div>
 
     <div class="job">
